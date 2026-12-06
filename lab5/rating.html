@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMDBpochti — Рейтинг</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header-bar">
+        <h1 class="header-bar__title">IMDBpochti</h1>
+        <nav class="header-bar__nav">
+            <a class="header-bar__link" href="index.html">Главная</a>
+            <a class="header-bar__link" href="movies.html">Фильмы</a>
+            <a class="header-bar__link" href="series.html">Сериалы</a>
+            <a class="header-bar__link header-bar__link--active" href="rating.html">Рейтинг</a>
+            <a class="header-bar__link" href="login.html">Вход</a>
+        </nav>
+    </header>
+
+    <main class="content-area">
+
+        <h2>Топ-10 по версии IMDBpochti</h2>
+
+        <p id="rating-message" role="status"></p>
+
+        <table class="rating-table">
+            <thead>
+                <tr>
+                    <th class="rating-table__cell--title">Название</th>
+                    <th class="rating-table__cell--year">Год</th>
+                    <th class="rating-table__cell--score">Оценка</th>
+                </tr>
+            </thead>
+            <tbody id="rating-rows"></tbody>
+        </table>
+
+        <p><a href="index.html">Назад на главную</a></p>
+
+    </main>
+
+    <script src="js/rating.js" defer></script>
+</body>
+</html>
